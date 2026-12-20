@@ -1,0 +1,4 @@
+.presentation-dock { display:flex; align-items:center; margin-left:auto; gap:6px }
+.presentation-dock button { position:static }
+.eyebrow { font-size:.85rem; letter-spacing:.15em; color:var(--brass); line-height:1.7; margin:0 }
+@media (max-width:720px) { .presentation-dock {gap:0} }

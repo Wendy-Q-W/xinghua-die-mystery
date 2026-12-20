@@ -1,0 +1,42 @@
+{
+  "name": "xinghuadie-can-ye-yi-yun",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "杏花牒：残页疑云，由 Wendy-Q-W 创作的中文悬疑解谜网页游戏",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "check": "node scripts/check.mjs",
+    "package:demo": "python scripts/package-demo.py",
+    "export:github": "python scripts/export-github.py"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/node": "24.10.1",
+    "typescript": "7.0.2",
+    "vite": "8.4.1",
+    "vitest": "5.1.2"
+  },
+  "author": "Wendy-Q-W",
+  "license": "MIT",
+  "keywords": [
+    "game",
+    "visual-novel",
+    "mystery",
+    "typescript",
+    "vite",
+    "chinese",
+    "puzzle"
+  ]
+}

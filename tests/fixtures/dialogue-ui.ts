@@ -1,0 +1,2 @@
+import type {Page} from '@playwright/test';
+export async function dismissDialogue(page:Page){for(let i=0;i<12;i++){const dialog=page.locator('dialog[data-story-dialog][open]');if(!await dialog.count())return;const next=dialog.getByRole('button',{name:'继续剧情',exact:true});if(await next.count())await next.click();else {const choice=dialog.getByRole('button',{name:'询问曲名',exact:true});if(await choice.count())await choice.click();else return;}}}

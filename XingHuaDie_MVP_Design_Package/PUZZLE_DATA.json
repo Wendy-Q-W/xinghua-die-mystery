@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0.0",
+  "gameTitle": "杏花牒：残页疑云",
+  "puzzles": [
+    {
+      "puzzleId": "PZ_01_NARRATOR",
+      "order": 1,
+      "difficulty": "TUTORIAL",
+      "title": "第一卷：消失的在场者",
+      "contradiction": {
+        "targetKeywordIds": ["KW_01_A1", "KW_01_B1"]
+      },
+      "requiredEvidenceCount": 1,
+      "correctEvidenceIds": ["EV_01_NARRATOR_SHIFT"],
+      "correctOptionId": "OPT_01_B"
+    },
+    {
+      "puzzleId": "PZ_02_DEATH_DATE",
+      "order": 2,
+      "difficulty": "INTERMEDIATE",
+      "title": "第二卷：错位的死期",
+      "contradiction": {
+        "targetKeywordIds": ["KW_02_A2", "KW_02_B2"]
+      },
+      "requiredEvidenceCount": 2,
+      "correctEvidenceIds": ["EV_01_NARRATOR_SHIFT", "EV_02_MEDICAL_NOTE"],
+      "correctOptionId": "OPT_02_C"
+    },
+    {
+      "puzzleId": "PZ_03_REINTERPRET",
+      "order": 3,
+      "difficulty": "REINTERPRETATION",
+      "title": "第三卷：执笔人是谁？",
+      "contradiction": {
+        "targetKeywordIds": ["KW_03_A1", "KW_03_C1"]
+      },
+      "requiredEvidenceCount": 2,
+      "correctEvidenceIds": ["EV_02_MEDICAL_NOTE", "EV_04_SHRINE_MIRROR"],
+      "correctOptionId": "OPT_03_A"
+    }
+  ]
+}

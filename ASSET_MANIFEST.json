@@ -1,0 +1,889 @@
+{
+  "schemaVersion": "1.0.0",
+  "gameTitle": "杏花牒：残页疑云",
+  "milestone": "雨夜封面与人物重绘、双结局回看及离线试玩",
+  "updatedAt": "2026-12-19",
+  "policy": {
+    "runtimeRemoteAssets": false,
+    "externalFonts": false,
+    "generatedArtIsHistoricalReconstruction": false
+  },
+  "assets": [
+    {
+      "id": "intro-node-001",
+      "path": "public/assets/content/intro.json",
+      "type": "json",
+      "priority": "P0",
+      "status": "in-use",
+      "source": "docs/design/SCENE_SCRIPT.md / NODE_001",
+      "aiUsage": "Codex 按提供文本结构化为 JSON，未新增剧情",
+      "fictionStatus": "现代人物与情节为艺术虚构",
+      "rightsReview": "用户提供的项目文稿；制作人投稿前复核"
+    },
+    {
+      "id": "cover-code-illustration",
+      "path": "src/styles/main.css",
+      "type": "css-illustration",
+      "priority": "P0",
+      "status": "replaced",
+      "source": "本轮 Codex 编写的 CSS 残页、半镜、窗格意象",
+      "aiUsage": "Codex 生成代码；未调用生图工具",
+      "fictionStatus": "装饰意象，非历史文物复原",
+      "rightsReview": "未使用外部图片、字体或图标",
+      "replacedBy": "songjiang-night",
+      "note": "封面现用雨夜插画、书法题字与程序绘制的飘花和雨丝。"
+    },
+    {
+      "id": "favicon",
+      "path": "public/favicon.svg",
+      "type": "svg",
+      "priority": "P0",
+      "status": "in-use",
+      "source": "本轮 Codex 编写的几何镜面图形",
+      "aiUsage": "Codex 生成 SVG 代码",
+      "fictionStatus": "现代图形标识，非历史文物",
+      "rightsReview": "未使用第三方图标"
+    },
+    {
+      "id": "collation-config-C02",
+      "path": "docs/design/PUZZLE_DATA.json",
+      "type": "json-bundled-content",
+      "priority": "P0",
+      "status": "in-use",
+      "source": "原 PUZZLE_DATA 与 PUZZLE_DESIGN；制作人授权补齐 C02 内容",
+      "aiUsage": "Codex 补写三题各三版游戏改编文本、选项、提示、反馈、证据说明与配置；原答案与 ID 保留",
+      "fictionStatus": "所有新增文献节选和叙事均为游戏改编，非原文引文",
+      "rightsReview": "制作人授权项目文稿；未新增外部图像/音频/字体"
+    },
+    {
+      "id": "library-placeholder",
+      "path": "public/assets/backgrounds/library-placeholder.svg",
+      "type": "svg-placeholder",
+      "priority": "P0",
+      "status": "fallback",
+      "source": "Codex 本轮编写的同机位代码场景",
+      "aiUsage": "Codex SVG 代码，无生图服务",
+      "fictionStatus": "游戏改编占位，非史迹或文物复原",
+      "rightsReview": "无第三方素材",
+      "replacedBy": "mirror-library",
+      "note": "保留为对应 WebP 加载失败时的本地视觉回退。"
+    },
+    {
+      "id": "shrine-placeholder",
+      "path": "public/assets/backgrounds/shrine-placeholder.svg",
+      "type": "svg-placeholder",
+      "priority": "P0",
+      "status": "fallback",
+      "source": "Codex 本轮编写的同机位代码场景",
+      "aiUsage": "Codex SVG 代码，无生图服务",
+      "fictionStatus": "游戏改编占位，非史迹或文物复原",
+      "rightsReview": "无第三方素材",
+      "replacedBy": "mirror-shrine",
+      "note": "保留为对应 WebP 加载失败时的本地视觉回退。"
+    },
+    {
+      "id": "complete-dialogue",
+      "path": "src/data/story.ts",
+      "type": "dialogue-data",
+      "priority": "P0",
+      "status": "in-use",
+      "source": "docs/design/SCENE_SCRIPT.md、DIALOGUE_TABLE.md、ENDING_LOGIC.md",
+      "aiUsage": "Codex 根据原案改编叙事及两条对白分支。杏花笺和拾音是新增虚构支线。",
+      "fictionStatus": "文学改编；现代人物与幻境为虚构；非历史原文引文",
+      "rightsReview": "制作人提供原案；未引入外部素材"
+    },
+    {
+      "id": "bg-01-contemporary-archive",
+      "path": "public/assets/backgrounds/bg-01-contemporary-archive.webp",
+      "type": "webp",
+      "priority": "P0",
+      "status": "in-use",
+      "source": "https://share.gemini.google/mrkY9iIDpHp3 / BG_01；docs/art/source-samples/BG_01.webp字节不变复制",
+      "aiUsage": "Gemini分享页标注AI生成；Codex只下载/检查/集成，没有另行生图",
+      "fictionStatus": "游戏意象，非松江史迹精确复原；图中拟文字不作谜题内容",
+      "rightsReview": "制作人提供分享来源；不推断平台外原始作者信息",
+      "width": 1376,
+      "height": 768,
+      "format": "WEBP",
+      "mode": "RGB",
+      "alpha": false,
+      "bytes": 143018,
+      "sha256": "b3412d52336258ac1139f8f32e43954ed27afc082a0de26d4d999a862261cf79",
+      "scenes": [
+        "SCN_COVER",
+        "SCN_INTRO"
+      ],
+      "note": "用于游玩指南和古籍馆内的序幕对白。"
+    },
+    {
+      "id": "ui-icons-local",
+      "path": "public/assets/ui/icons.svg",
+      "type": "svg-symbol-sprite",
+      "priority": "P0",
+      "status": "in-use",
+      "source": "Codex依据已归档铜镜/残稿意象编写SVG；非历史器物复原",
+      "aiUsage": "代码绘制，无外部图标库/生图服务",
+      "fictionStatus": "UI图形",
+      "rightsReview": "无第三方图标",
+      "symbols": [
+        "mirror",
+        "evidence",
+        "sound-on",
+        "sound-off",
+        "blossom",
+        "expand",
+        "contract",
+        "return",
+        "journal",
+        "arrow",
+        "play",
+        "close"
+      ],
+      "scenes": [
+        "SCN_COVER",
+        "SCN_INTRO",
+        "STAGE_1",
+        "STAGE_2",
+        "SCN_ENDING"
+      ]
+    },
+    {
+      "id": "procedural-audio",
+      "path": "src/audio/audio-director.ts",
+      "type": "procedural-web-audio",
+      "priority": "P0",
+      "status": "in-use",
+      "source": "Codex 使用原生 Web Audio 编写声场与配乐，见 src/audio/soundscape.ts。双声道程序雨声、拨弦动机、合镜与校勘反馈。",
+      "aiUsage": "程序合成；未调用音频生成服务，未取得或伪造录制音频文件",
+      "fictionStatus": "声音设计；不声称真实箫琴/青铜录音",
+      "rightsReview": "无外部录音或配乐",
+      "defaultEnabled": false,
+      "requiresUserGesture": true,
+      "remoteRequests": false,
+      "scenes": [
+        "SCN_COVER",
+        "SCN_INTRO",
+        "STAGE_1",
+        "STAGE_2",
+        "SCN_ENDING"
+      ]
+    },
+    {
+      "id": "producer-upload-01",
+      "path": "public/assets/backgrounds/songjiang-rain.webp",
+      "type": "webp",
+      "priority": "P0",
+      "status": "in-use",
+      "source": "制作人于2026-12-05在当前对话上传",
+      "aiUsage": "未核实；不推断为Gemini或豆包生成；Codex仅检查、归档与格式转换，没有新生图",
+      "fictionStatus": "游戏意象，非史迹精确复原，图中拟文字不是谜题文本",
+      "sourcePath": "docs/art/source-uploads/songjiang-rain.png",
+      "sourceSha256": "f305e937398820c8f424c86a8f6c56e8cdc40708a1787dab8f9db97e0c2412c6",
+      "width": 1376,
+      "height": 768,
+      "mode": "RGB",
+      "alpha": false,
+      "bytes": 199358,
+      "sha256": "0c5f35e8947f3ff74949fd44c4a85f14f8103fe7d5e0b6f4b08fdc5a93738b76",
+      "scenes": [
+        "SCN_INTRO"
+      ],
+      "notes": "松江雨景、塔影与文献展窗"
+    },
+    {
+      "id": "producer-upload-02",
+      "path": "docs/art/source-uploads/bronze-mirror-still-life.png",
+      "type": "png-source",
+      "priority": "P1",
+      "status": "source-archive",
+      "source": "制作人于2026-12-05在当前对话上传",
+      "aiUsage": "未核实；不推断为Gemini或豆包生成；Codex仅检查、归档与格式转换，没有新生图",
+      "fictionStatus": "游戏意象，非史迹精确复原，图中拟文字不是谜题文本",
+      "sourcePath": "docs/art/source-uploads/bronze-mirror-still-life.png",
+      "sourceSha256": "8c81d4b8bccacaa4d777fda08db45f60f35c3f2cbbfa57c1ff7e9eb993880e86",
+      "width": 1376,
+      "height": 768,
+      "mode": "RGB",
+      "alpha": false,
+      "bytes": 842411,
+      "sha256": "8c81d4b8bccacaa4d777fda08db45f60f35c3f2cbbfa57c1ff7e9eb993880e86",
+      "scenes": [],
+      "notes": "原件保留，轻量派生图用于 NODE_201",
+      "runtimePath": "public/assets/backgrounds/bronze-mirror-still-life.webp"
+    },
+    {
+      "id": "producer-upload-03",
+      "path": "docs/art/source-uploads/rainy-courtyard.png",
+      "type": "png-source",
+      "priority": "P1",
+      "status": "source-archive",
+      "source": "制作人于2026-12-05在当前对话上传",
+      "aiUsage": "未核实；不推断为Gemini或豆包生成；Codex仅检查、归档与格式转换，没有新生图",
+      "fictionStatus": "游戏意象，非史迹精确复原，图中拟文字不是谜题文本",
+      "sourcePath": "docs/art/source-uploads/rainy-courtyard.png",
+      "sourceSha256": "ea535f44c65cb1b7de1ff0cb0926c3a2f1ffc33e24525fac42a391826862eeb5",
+      "width": 1376,
+      "height": 768,
+      "mode": "RGB",
+      "alpha": false,
+      "bytes": 1745541,
+      "sha256": "ea535f44c65cb1b7de1ff0cb0926c3a2f1ffc33e24525fac42a391826862eeb5",
+      "scenes": [],
+      "notes": "原件保留，轻量派生图用于 NODE_303_LOOP",
+      "runtimePath": "public/assets/backgrounds/rainy-courtyard.webp"
+    },
+    {
+      "id": "producer-upload-04",
+      "path": "public/assets/backgrounds/archive-display.webp",
+      "type": "webp",
+      "priority": "P0",
+      "status": "in-use",
+      "source": "制作人于2026-12-05在当前对话上传",
+      "aiUsage": "未核实；不推断为Gemini或豆包生成；Codex仅检查、归档与格式转换，没有新生图",
+      "fictionStatus": "游戏意象，非史迹精确复原，图中拟文字不是谜题文本",
+      "sourcePath": "docs/art/source-uploads/archive-display.png",
+      "sourceSha256": "f82eb046c4f181b350cb2eca65284112ae8cb68b07c062156b81cd520e287929",
+      "width": 1376,
+      "height": 768,
+      "mode": "RGB",
+      "alpha": false,
+      "bytes": 127654,
+      "sha256": "7d4cb4e1fd13d5a30afc87f28e8b5c98daf2e4dc1de476808271b3fcbe2c357f",
+      "scenes": [
+        "STAGE_1"
+      ],
+      "notes": "古籍陈列与残页意象"
+    },
+    {
+      "id": "mirror-library",
+      "type": "webp",
+      "priority": "P1",
+      "status": "in-use",
+      "path": "public/assets/backgrounds/mirror-library.webp",
+      "format": "WEBP",
+      "width": 1145,
+      "height": 687,
+      "mode": "RGB",
+      "alpha": false,
+      "bytes": 135418,
+      "sha256": "a84be67426d703b7468b51d5e8cb34acf6ad72c4af21842643a1ce13a90387de",
+      "source": "docs/art/mirror-sources/mirror-scenes-atlas.png",
+      "sourceSha256": "ca7d91ef12b11cc4afefa5628bf8425bdb19d0015af462255d74bbb381a749b3",
+      "aiUsage": "OpenAI ImageGen 内置工具生成，Codex 裁分配准并集成",
+      "fictionStatus": "游戏意象，非史迹或文物复原",
+      "rightsReview": "本项目生成；制作人核对比赛用图声明",
+      "scenes": [
+        "STAGE_2"
+      ],
+      "note": "生成图上半，显示当代松江古籍馆。裁分 [0,0,1145,687]。"
+    },
+    {
+      "id": "mirror-shrine",
+      "type": "webp",
+      "priority": "P1",
+      "status": "in-use",
+      "path": "public/assets/backgrounds/mirror-shrine.webp",
+      "format": "WEBP",
+      "width": 1145,
+      "height": 687,
+      "mode": "RGB",
+      "alpha": false,
+      "bytes": 155040,
+      "sha256": "ce3c152b3ce6e237fe75101e22d2c3443e8a571f5f86c062f88a236e164e6836",
+      "source": "docs/art/mirror-sources/mirror-scenes-atlas.png",
+      "sourceSha256": "ca7d91ef12b11cc4afefa5628bf8425bdb19d0015af462255d74bbb381a749b3",
+      "aiUsage": "OpenAI ImageGen 内置工具生成，Codex 裁分配准并集成",
+      "fictionStatus": "游戏意象，非史迹或文物复原",
+      "rightsReview": "本项目生成；制作人核对比赛用图声明",
+      "scenes": [
+        "STAGE_2"
+      ],
+      "note": "生成图下半，显示晚明茆龛。裁分 [0,687,1145,687]。"
+    },
+    {
+      "id": "bronze-mirror",
+      "type": "webp",
+      "priority": "P1",
+      "status": "in-use",
+      "path": "public/assets/props/bronze-mirror.webp",
+      "format": "WEBP",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha": true,
+      "bytes": 89656,
+      "sha256": "063d159c4282d87e7765a57dade803719e11c51fc4646b89373ad5228846a8fb",
+      "source": "docs/art/mirror-sources/bronze-mirror.png",
+      "sourceSha256": "6b9846198be00a994beeb6da4997800eb5022bedafa9ea5a7f5eb2476e244902",
+      "aiUsage": "OpenAI ImageGen 内置工具生成，Codex 裁分配准并集成",
+      "fictionStatus": "游戏意象，非史迹或文物复原",
+      "rightsReview": "本项目生成；制作人核对比赛用图声明",
+      "scenes": [
+        "STAGE_2"
+      ],
+      "note": "铜镜透明贴图，CSS 取左右半边与扫描镜柄。裁取 [66,78,1108,1108] 后缩为 512×512，保留 Alpha。"
+    },
+    {
+      "id": "portrait-shen-che",
+      "type": "webp",
+      "priority": "P1",
+      "status": "in-use",
+      "path": "public/assets/characters/shen-che.webp",
+      "format": "WEBP",
+      "width": 1086,
+      "height": 1448,
+      "mode": "RGBA",
+      "alpha": true,
+      "bytes": 320758,
+      "sha256": "0bdbb8e6618248db19fb6230ceead487f82337b8ab705b271e238223ac30f199",
+      "source": "docs/art/portraits-v2/shen-che.png",
+      "sourceSha256": "216f025bb9577e68c9b857c7806725ba2969cbbf4c9a85f6c07188ba0db1133e",
+      "aiUsage": "内置 OpenAI ImageGen 参考项目角色与场景重绘，按原尺寸编码为透明 WebP。",
+      "rightsReview": "原设来自制作人提供的 Gemini 美术记录，参考图及生成记录已归档。",
+      "fictionStatus": "角色艺术形象",
+      "nodes": [
+        "ACT_001",
+        "NODE_102",
+        "NODE_203"
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "promptPath": "docs/art/portraits-v2/PROMPTS.md"
+    },
+    {
+      "id": "portrait-yang-yan",
+      "type": "webp",
+      "priority": "P1",
+      "status": "in-use",
+      "path": "public/assets/characters/yang-yan.webp",
+      "format": "WEBP",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha": true,
+      "bytes": 367060,
+      "sha256": "c36c5134acea9690d0ac3160eec9b5d12d0bbf6b681cf8a97d726b1673db64f3",
+      "source": "docs/art/portraits-v2/yang-yan.png",
+      "sourceSha256": "f54416f745d4b24eb759146afce87ca4907772f39ca1eb6b5b7107e1d26b812f",
+      "aiUsage": "内置 OpenAI ImageGen 参考项目角色与场景重绘，按原尺寸编码为透明 WebP。",
+      "rightsReview": "原设来自制作人提供的 Gemini 美术记录，参考图及生成记录已归档。",
+      "fictionStatus": "角色艺术形象",
+      "nodes": [
+        "NODE_002",
+        "NODE_003",
+        "NODE_201"
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "promptPath": "docs/art/portraits-v2/PROMPTS.md"
+    },
+    {
+      "id": "portrait-yang-yan-sad",
+      "type": "webp",
+      "priority": "P1",
+      "status": "in-use",
+      "path": "public/assets/characters/yang-yan-sad.webp",
+      "format": "WEBP",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha": true,
+      "bytes": 286334,
+      "sha256": "8f2f09b3587d0b99d7a15dfc3995a65f0c8d26483ae96ae93428737bfd56b59b",
+      "source": "docs/art/portraits-v2/yang-yan-sad.png",
+      "sourceSha256": "197b3a70e22ed7a818a6fdbc7d6bc188f51f45b1bfd2a2a0872f3467f05d520f",
+      "aiUsage": "内置 OpenAI ImageGen 参考项目角色与场景重绘，按原尺寸编码为透明 WebP。",
+      "rightsReview": "原设来自制作人提供的 Gemini 美术记录，参考图及生成记录已归档。",
+      "fictionStatus": "角色艺术形象",
+      "nodes": [
+        "NODE_103"
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "promptPath": "docs/art/portraits-v2/PROMPTS.md"
+    },
+    {
+      "id": "portrait-zhang-shengqing",
+      "type": "webp",
+      "priority": "P1",
+      "status": "in-use",
+      "path": "public/assets/characters/zhang-shengqing.webp",
+      "format": "WEBP",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha": true,
+      "bytes": 373946,
+      "sha256": "78c1ff33c086f7cd93feedcb724c9ebc5cc73dc43c4f9fb4a897fe6f1ef63aa7",
+      "source": "docs/art/portraits-v2/zhang-shengqing.png",
+      "sourceSha256": "730b0669e43825658b974e337c71588ddf004f02d02fb895e804c43f9b13c5a2",
+      "aiUsage": "内置 OpenAI ImageGen 参考项目角色与场景重绘，按原尺寸编码为透明 WebP。",
+      "rightsReview": "原设来自制作人提供的 Gemini 美术记录，参考图及生成记录已归档。",
+      "fictionStatus": "角色艺术形象",
+      "nodes": [
+        "NODE_302"
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "promptPath": "docs/art/portraits-v2/PROMPTS.md"
+    },
+    {
+      "id": "portrait-yang-youyan",
+      "type": "webp",
+      "priority": "P1",
+      "status": "in-use",
+      "path": "public/assets/characters/yang-youyan.webp",
+      "format": "WEBP",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha": true,
+      "bytes": 435246,
+      "sha256": "de2a746b43f784d80d6d443b52c8f1bf7db053cdf87cbd72c0b7f044d36cf1f5",
+      "source": "docs/art/portraits-v2/yang-youyan.png",
+      "sourceSha256": "a4aafd5a34773a1c33574cdd6799616aaa59daaae53ef2f6567eeca4eabc36e5",
+      "aiUsage": "内置 OpenAI ImageGen 参考项目角色与场景重绘，按原尺寸编码为透明 WebP。",
+      "rightsReview": "原设来自制作人提供的 Gemini 美术记录，参考图及生成记录已归档。",
+      "fictionStatus": "角色艺术形象",
+      "nodes": [
+        "NODE_204"
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "promptPath": "docs/art/portraits-v2/PROMPTS.md"
+    },
+    {
+      "id": "portrait-yang-youyan-sad",
+      "type": "webp",
+      "priority": "P1",
+      "status": "in-use",
+      "path": "public/assets/characters/yang-youyan-sad.webp",
+      "format": "WEBP",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha": true,
+      "bytes": 320302,
+      "sha256": "84588bfabb45d846397d0b1f02103f294315e98aa39732cb27b739d3dd296a64",
+      "source": "docs/art/portraits-v2/yang-youyan-sad.png",
+      "sourceSha256": "88696e5a7ee08fbfc9575f450b4c99e8d2feba680cdf006f43040d5886473ffa",
+      "aiUsage": "内置 OpenAI ImageGen 参考项目角色与场景重绘，按原尺寸编码为透明 WebP。",
+      "rightsReview": "原设来自制作人提供的 Gemini 美术记录，参考图及生成记录已归档。",
+      "fictionStatus": "角色艺术形象",
+      "nodes": [
+        "NODE_301"
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "promptPath": "docs/art/portraits-v2/PROMPTS.md"
+    },
+    {
+      "id": "portrait-yang-youyan-dawn",
+      "type": "webp",
+      "priority": "P1",
+      "status": "in-use",
+      "fictionStatus": "角色艺术形象",
+      "nodes": [
+        "NODE_304_TRUE"
+      ],
+      "path": "public/assets/characters/yang-youyan-dawn.webp",
+      "format": "WEBP",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha": true,
+      "bytes": 355178,
+      "sha256": "9ab8a4dc189d6c79cd3b4e587d14115d0251c6ec8e8a8d85bd4d5ead28aabdbc",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "source": "docs/art/portraits-v2/yang-youyan-dawn.png",
+      "sourceSha256": "0d2c1d349bebef9fc0b84c732a07e43afcacfd0d6805711509b6c11c375070f2",
+      "promptPath": "docs/art/portraits-v2/PROMPTS.md",
+      "aiUsage": "内置 OpenAI ImageGen 参考项目角色与场景重绘，按原尺寸编码为透明 WebP。",
+      "rightsReview": "原设来自制作人提供的 Gemini 美术记录，参考图及生成记录已归档。"
+    },
+    {
+      "id": "portrait-chen-jiru",
+      "type": "webp",
+      "priority": "P1",
+      "status": "in-use",
+      "path": "public/assets/characters/chen-jiru.webp",
+      "format": "WEBP",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha": true,
+      "bytes": 422528,
+      "sha256": "b438a3fadb30cc0e6324a3e6e7031b2a5aca8bfc1885b157442bf4c536cc0e1e",
+      "source": "docs/art/portraits-v2/chen-jiru.png",
+      "sourceSha256": "251c6f5dbc6f0e6d3e8b8896acd83856a10d85ca8d92435e1bc0473555d37c25",
+      "aiUsage": "内置 OpenAI ImageGen 参考项目角色与场景重绘，按原尺寸编码为透明 WebP。",
+      "rightsReview": "原设来自制作人提供的 Gemini 美术记录，参考图及生成记录已归档。",
+      "fictionStatus": "角色艺术形象",
+      "nodes": [
+        "NODE_101",
+        "NODE_202"
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "promptPath": "docs/art/portraits-v2/PROMPTS.md"
+    },
+    {
+      "id": "bronze-mirror-still-life",
+      "type": "webp",
+      "priority": "P1",
+      "status": "in-use",
+      "path": "public/assets/backgrounds/bronze-mirror-still-life.webp",
+      "format": "WEBP",
+      "width": 1024,
+      "height": 572,
+      "mode": "RGB",
+      "alpha": false,
+      "bytes": 31404,
+      "sha256": "e564fed6a69d18f57574b2077116a9c048da72f6b1ce295ef0b7b48159f1b94f",
+      "source": "docs/art/source-uploads/bronze-mirror-still-life.png",
+      "sourceSha256": "8c81d4b8bccacaa4d777fda08db45f60f35c3f2cbbfa57c1ff7e9eb993880e86",
+      "aiUsage": "制作人提供旧插画，来源工具未核实；Codex缩放与网页呈现",
+      "fictionStatus": "游戏意象，非史迹精确复原，图中拟文字不是谜题文本",
+      "rightsReview": "制作人上传",
+      "nodes": [
+        "NODE_201"
+      ]
+    },
+    {
+      "id": "rainy-courtyard",
+      "type": "webp",
+      "priority": "P1",
+      "status": "in-use",
+      "path": "public/assets/backgrounds/rainy-courtyard.webp",
+      "format": "WEBP",
+      "width": 1024,
+      "height": 572,
+      "mode": "RGB",
+      "alpha": false,
+      "bytes": 99138,
+      "sha256": "76901d445ee1cb76be5911c27b86e8b1ca338cb8b9ed677ff8b509c91edfb7ee",
+      "source": "docs/art/source-uploads/rainy-courtyard.png",
+      "sourceSha256": "ea535f44c65cb1b7de1ff0cb0926c3a2f1ffc33e24525fac42a391826862eeb5",
+      "aiUsage": "制作人提供旧插画，来源工具未核实；Codex缩放与网页呈现",
+      "fictionStatus": "游戏意象，非史迹精确复原，图中拟文字不是谜题文本",
+      "rightsReview": "制作人上传",
+      "nodes": [
+        "NODE_303_LOOP"
+      ]
+    },
+    {
+      "id": "songjiang-night",
+      "path": "public/assets/backgrounds/songjiang-night.webp",
+      "type": "webp",
+      "priority": "P0",
+      "status": "in-use",
+      "source": "OpenAI ImageGen",
+      "aiUsage": "内置工具生成，按原尺寸转码为 WebP。",
+      "fictionStatus": "游戏意象与美术题字",
+      "promptPath": "docs/art/RAIN_EDITION.md",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "alpha": false,
+      "bytes": 359104,
+      "sha256": "41b88ec731d359d73f8796390979298a9bf3a5c9660b7699fb3598b667dd857a",
+      "scenes": [
+        "SCN_COVER"
+      ]
+    },
+    {
+      "id": "songjiang-dawn",
+      "path": "public/assets/backgrounds/songjiang-dawn.webp",
+      "type": "webp",
+      "priority": "P0",
+      "status": "in-use",
+      "source": "OpenAI ImageGen",
+      "aiUsage": "内置工具生成，按原尺寸转码为 WebP。",
+      "fictionStatus": "游戏意象与美术题字",
+      "promptPath": "docs/art/RAIN_EDITION.md",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "alpha": false,
+      "bytes": 482174,
+      "sha256": "54057db9178a081fe8f1a62ffa86d35bf68c08f7b7e7e539fb779e591f0b5a92",
+      "scenes": [
+        "SCN_ENDING"
+      ]
+    },
+    {
+      "id": "title-calligraphy",
+      "path": "public/assets/ui/title.webp",
+      "type": "webp",
+      "priority": "P0",
+      "status": "in-use",
+      "source": "OpenAI ImageGen",
+      "aiUsage": "内置工具生成，按原尺寸转码为 WebP。",
+      "fictionStatus": "游戏意象与美术题字",
+      "promptPath": "docs/art/RAIN_EDITION.md",
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "alpha": true,
+      "bytes": 502350,
+      "sha256": "87096893694db3555f04798ba3166e558ddc9df477fa865b111ba8a98c741b24",
+      "scenes": [
+        "SCN_COVER"
+      ]
+    }
+  ],
+  "plannedAssets": [
+    {
+      "id": "bg_library_2026",
+      "suggestedPath": "public/assets/backgrounds/mirror-library.webp",
+      "priority": "P1",
+      "status": "fulfilled-by-runtime-asset",
+      "sourceSpec": "docs/design/MIRROR_ASSET_LIST.md",
+      "targetSize": "1600x900",
+      "targetBytes": "<300KB",
+      "originalSuggestedPath": "public/assets/backgrounds/bg_library_2026.webp",
+      "runtimeAssetId": "mirror-library"
+    },
+    {
+      "id": "bg_shrine_1622",
+      "suggestedPath": "public/assets/backgrounds/mirror-shrine.webp",
+      "priority": "P1",
+      "status": "fulfilled-by-runtime-asset",
+      "sourceSpec": "docs/design/MIRROR_ASSET_LIST.md",
+      "targetSize": "1600x900",
+      "targetBytes": "<300KB",
+      "originalSuggestedPath": "public/assets/backgrounds/bg_shrine_1622.webp",
+      "runtimeAssetId": "mirror-shrine"
+    },
+    {
+      "id": "mirror_left",
+      "suggestedPath": "public/assets/props/bronze-mirror.webp",
+      "priority": "P1",
+      "status": "fulfilled-by-runtime-asset",
+      "sourceSpec": "docs/design/MIRROR_ASSET_LIST.md",
+      "targetSize": "400x800 transparent",
+      "originalSuggestedPath": "public/assets/ui/mirror_left.png",
+      "runtimeAssetId": "bronze-mirror"
+    },
+    {
+      "id": "mirror_right",
+      "suggestedPath": "public/assets/props/bronze-mirror.webp",
+      "priority": "P1",
+      "status": "fulfilled-by-runtime-asset",
+      "sourceSpec": "docs/design/MIRROR_ASSET_LIST.md",
+      "targetSize": "400x800 transparent",
+      "originalSuggestedPath": "public/assets/ui/mirror_right.png",
+      "runtimeAssetId": "bronze-mirror"
+    }
+  ],
+  "audio": [
+    {
+      "assetId": "procedural-audio",
+      "delivery": "runtime synthesis; no audio file",
+      "status": "in-use"
+    }
+  ],
+  "characters": [
+    {
+      "assetId": "portrait-shen-che",
+      "nodes": [
+        "ACT_001",
+        "NODE_102",
+        "NODE_203"
+      ],
+      "background": "transparent portrait layered in front of scene art"
+    },
+    {
+      "assetId": "portrait-yang-yan",
+      "nodes": [
+        "NODE_002",
+        "NODE_003",
+        "NODE_201"
+      ],
+      "background": "transparent portrait layered in front of scene art"
+    },
+    {
+      "assetId": "portrait-yang-yan-sad",
+      "nodes": [
+        "NODE_103"
+      ],
+      "background": "transparent portrait layered in front of scene art"
+    },
+    {
+      "assetId": "portrait-zhang-shengqing",
+      "nodes": [
+        "NODE_302"
+      ],
+      "background": "transparent portrait layered in front of scene art"
+    },
+    {
+      "assetId": "portrait-yang-youyan",
+      "nodes": [
+        "NODE_204"
+      ],
+      "background": "transparent portrait layered in front of scene art"
+    },
+    {
+      "assetId": "portrait-yang-youyan-sad",
+      "nodes": [
+        "NODE_301"
+      ],
+      "background": "transparent portrait layered in front of scene art"
+    },
+    {
+      "assetId": "portrait-yang-youyan-dawn",
+      "nodes": [
+        "NODE_304_TRUE"
+      ],
+      "background": "transparent portrait layered in front of scene art"
+    },
+    {
+      "assetId": "portrait-chen-jiru",
+      "nodes": [
+        "NODE_101",
+        "NODE_202"
+      ],
+      "background": "transparent portrait layered in front of scene art"
+    }
+  ],
+  "runtimeDependencies": [],
+  "dependencyRecord": "package.json / pnpm-lock.yaml",
+  "artAudit": {
+    "date": "2026-12-05",
+    "stage": "A-D only; no runtime integration",
+    "sourceService": "Gemini",
+    "sourceUrl": "https://share.gemini.google/mrkY9iIDpHp3",
+    "publishedSnapshotReadable": true,
+    "privateHistoryCompleteness": "not-verifiable",
+    "catalogPath": "docs/art/SHARE_ASSET_CATALOG.json",
+    "localInventoryPath": "docs/art/LOCAL_ASSET_INVENTORY.json",
+    "sampleMetadataPath": "docs/art/source-samples/SAMPLE_METADATA.json",
+    "reportPath": "docs/art/INTEGRATION_REPORT.md",
+    "missingListPath": "docs/art/ASSET_MISSING.md",
+    "counts": {
+      "visibleGeneratedImages": 30,
+      "downloadedPageImageSamples": 3,
+      "previewImagesNotIndividuallyDownloaded": 27,
+      "uiImagesNotObserved": 2,
+      "cssComponentProposals": 4,
+      "audioFiles": 0
+    },
+    "samplePaths": [
+      "docs/art/source-samples/BG_01.webp",
+      "docs/art/source-samples/CHAR_01_neutral.webp",
+      "docs/art/source-samples/UI_06.webp"
+    ],
+    "samplesAreRuntimeAssets": false,
+    "userApprovedIndividualFinalImages": false,
+    "blockers": [
+      "1622茆龛同机位图未证实存在；BG_02屯云馆不能代替",
+      "UI_06与沈澈neutral样本无Alpha",
+      "UI_01/02无可见图片实体；最终版本/部分尺寸待确认"
+    ],
+    "designConflictResolution": "保留既定文献名、1622年代、全部谜题答案/ID、C03热点与EV_04门禁；不以美术示意覆盖规则",
+    "aiUsage": "Codex读取Gemini公开历史并整理文档、下载3个页面样本；未调用生图/音频生成、未生成新图、未核实到豆包原件",
+    "auditTooling": "本机Python/Pillow用于离线格式与通道检查，不作为游戏运行/构建依赖；无新增安装",
+    "runtimeValidation": "Not Run in A-D; see integration report for separately listed checks"
+  },
+  "artIntegration": {
+    "date": "2026-12-05",
+    "sourceAudit": "docs/art/ASSET_AUDIT.md",
+    "runtimeArtwork": [
+      "bg-01-contemporary-archive",
+      "ui-icons-local"
+    ],
+    "proceduralAudio": "procedural-audio",
+    "runtimeRemoteAssets": false,
+    "newDependencies": [],
+    "retainedPlaceholders": [
+      "library-placeholder",
+      "shrine-placeholder"
+    ],
+    "notIntegrated": [
+      "CHAR_01_neutral (RGB白底)",
+      "UI_06 (RGB烘焙棋盘)",
+      "其他27图尚未单项下载",
+      "UI_01/02无图片实体",
+      "正式背景音乐/录制音效文件缺失"
+    ],
+    "inventoryPath": "docs/art/INTEGRATED_ASSET_INVENTORY.json",
+    "reportPath": "docs/art/INTEGRATION_REPORT.md",
+    "testResultsPath": "docs/art/INTEGRATION_TEST_RESULTS.json"
+  },
+  "producerUploadIntegration": {
+    "date": "2026-12-05",
+    "sourceCount": 4,
+    "runtimeCount": 4,
+    "originalsManifest": "docs/art/source-uploads/UPLOAD_MANIFEST.json",
+    "report": "docs/art/UPLOADED_ART_INTEGRATION.md",
+    "mainVisualUnchanged": true,
+    "mirrorPuzzleUnchanged": true
+  },
+  "mirrorArtworkIntegration": {
+    "scene": "STAGE_2",
+    "promptPath": "docs/art/mirror-sources/IMAGEGEN_PROMPTS.md",
+    "originals": [
+      {
+        "path": "docs/art/mirror-sources/mirror-scenes-atlas.png",
+        "format": "PNG",
+        "width": 1145,
+        "height": 1374,
+        "mode": "RGB",
+        "alpha": false,
+        "bytes": 2527354,
+        "sha256": "ca7d91ef12b11cc4afefa5628bf8425bdb19d0015af462255d74bbb381a749b3"
+      },
+      {
+        "path": "docs/art/mirror-sources/bronze-mirror.png",
+        "format": "PNG",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 2295360,
+        "sha256": "6b9846198be00a994beeb6da4997800eb5022bedafa9ea5a7f5eb2476e244902"
+      }
+    ],
+    "runtimeAssets": [
+      "mirror-library",
+      "mirror-shrine",
+      "bronze-mirror"
+    ],
+    "registration": "背景等分为两张1145×687，共用5:3画框。台历、牌位的字另由HTML呈现；三个热点仍使用既有坐标。",
+    "sprite": "同一透明铜镜贴图由CSS分别采样两半；扫描使用小型镜柄。",
+    "fallback": [
+      "library-placeholder",
+      "shrine-placeholder"
+    ]
+  },
+  "dialogueArtworkIntegration": {
+    "date": "2026-12-19",
+    "portraits": "docs/art/portraits-v2/PORTRAIT_MANIFEST.json",
+    "illustrations": [
+      "bronze-mirror-still-life",
+      "rainy-courtyard"
+    ],
+    "runtimeRemoteAssets": false,
+    "rendering": "全屏场景叠加人物与对白。开篇与终章使用对应的雨夜及晨光场景。",
+    "alphaProcessDocumentation": "docs/art/portraits-v2/PROMPTS.md",
+    "gallery": "docs/art/portraits-v2/index.html",
+    "check": "node scripts/check-portraits.mjs"
+  }
+}
