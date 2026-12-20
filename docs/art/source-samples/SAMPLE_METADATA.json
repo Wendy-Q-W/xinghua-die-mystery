@@ -1,0 +1,38 @@
+[
+  {
+    "id": "BG_01",
+    "format": "WEBP",
+    "width": 1376,
+    "height": 768,
+    "mode": "RGB",
+    "hasAlphaChannel": false,
+    "alphaExtrema": null,
+    "bytes": 143018,
+    "sha256": "b3412d52336258ac1139f8f32e43954ed27afc082a0de26d4d999a862261cf79",
+    "path": "docs/art/source-samples/BG_01.webp"
+  },
+  {
+    "id": "CHAR_01_neutral",
+    "format": "WEBP",
+    "width": 848,
+    "height": 1264,
+    "mode": "RGB",
+    "hasAlphaChannel": false,
+    "alphaExtrema": null,
+    "bytes": 111730,
+    "sha256": "c4905deea62171ce4c5230da9fa6e7a13c696f026bca44efcd458a5a56fa1266",
+    "path": "docs/art/source-samples/CHAR_01_neutral.webp"
+  },
+  {
+    "id": "UI_06",
+    "format": "WEBP",
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGB",
+    "hasAlphaChannel": false,
+    "alphaExtrema": null,
+    "bytes": 128368,
+    "sha256": "36ded2b9b3252585a70760d9c2893297c74f99059fb6d27b5238455759a03109",
+    "path": "docs/art/source-samples/UI_06.webp"
+  }
+]

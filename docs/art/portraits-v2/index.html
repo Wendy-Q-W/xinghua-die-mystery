@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>杏花牒 · 人物图录</title>
+<style>
+  * { box-sizing:border-box }
+  html { background:#081c20; color:#ffeeca; font:18px KaiTi, STKaiti, "Songti SC", serif }
+  body { max-width:1640px; margin:0 auto; padding:0 2.5vw 2.5vw; }
+  body::before { content:""; position:fixed; inset:0; background:linear-gradient(#02171b6b,#02161bc9),url(../../../public/assets/backgrounds/songjiang-night.webp) center / cover; z-index:-1 }
+  h1 { display:flex; align-items:center; justify-content:center; gap:.9em; letter-spacing:.3em; font-size:clamp(18px,2vw,32px); font-weight:400; margin:.8em auto; text-shadow:0 2px 6px #000 }
+  h1 img { height:2.1em }
+  h1::before,h1::after { content:""; flex:1; height:1px; background:linear-gradient(90deg,transparent,#f6cf88bb) }
+  h1::after { transform:rotate(180deg) }
+  main { display:grid; grid-template-columns:repeat(4,1fr); gap:clamp(8px,1.1vw,20px) }
+  a { position:relative; display:block; aspect-ratio:4/5; text-decoration:none; color:inherit; overflow:hidden; border:1px solid #d8b6768c; background:linear-gradient(135deg,#092b2ec7,#0719205e 70%); box-shadow:0 .3em 1em #00101180; backdrop-filter:blur(4px) }
+  a:last-child { background:linear-gradient(#1e282e29,#29170b85),url(../../../public/assets/backgrounds/songjiang-dawn.webp) 60% center / cover }
+  a img { position:absolute; bottom:0; left:0; width:100%; height:96%; object-fit:contain; object-position:bottom; filter:drop-shadow(0 5px 10px #020d1366) }
+  a:focus-visible, a:hover { outline:2px solid #f6dca2; outline-offset:2px }
+  span { position:absolute; inset:auto 0 0; padding:18% 0 4%; background:linear-gradient(transparent,#031719ed 82%); font-size:clamp(18px,1.85vw,30px); letter-spacing:.18em; text-align:center; text-shadow:1px 2px 5px #000 }
+  small { display:inline-block; font-size:.62em; vertical-align:.14em; letter-spacing:.1em; padding:.09em .27em; margin-left:.5em; color:#fff1d6; border:1px solid #ce875f; background:#862e20 }
+  @media(max-width:760px) { main { grid-template-columns:repeat(2,1fr) } }
+</style>
+<h1><img src="../../../public/assets/ui/title.webp" alt="杏花牒">人物图录</h1>
+<main>
+  <a href="chen-jiru.png"><img src="chen-jiru.png" alt=""><span>陈继儒</span></a>
+  <a href="shen-che.png"><img src="shen-che.png" alt=""><span>沈澈</span></a>
+  <a href="yang-yan.png"><img src="yang-yan.png" alt=""><span>杨砚</span></a>
+  <a href="yang-yan-sad.png"><img src="yang-yan-sad.png" alt=""><span>杨砚<small>忧思</small></span></a>
+  <a href="zhang-shengqing.png"><img src="zhang-shengqing.png" alt=""><span>张圣清</span></a>
+  <a href="yang-youyan.png"><img src="yang-youyan.png" alt=""><span>杨幽妍</span></a>
+  <a href="yang-youyan-sad.png"><img src="yang-youyan-sad.png" alt=""><span>杨幽妍<small>垂泪</small></span></a>
+  <a href="yang-youyan-dawn.png"><img src="yang-youyan-dawn.png" alt=""><span>杨幽妍<small>释然</small></span></a>
+</main>
+</html>

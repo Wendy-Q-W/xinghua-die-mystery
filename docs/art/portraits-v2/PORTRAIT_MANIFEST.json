@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-19",
+  "tool": "OpenAI ImageGen (built-in)",
+  "prompts": "docs/art/portraits-v2/PROMPTS.md",
+  "referenceArchive": "docs/art/portrait-sources/PORTRAIT_MANIFEST.json",
+  "encoding": "Edge WebP 0.90, native resolution, RGBA",
+  "portraits": [
+    {
+      "name": "shen-che",
+      "label": "沈澈",
+      "source": {
+        "path": "docs/art/portraits-v2/shen-che.png",
+        "format": "PNG",
+        "width": 1086,
+        "height": 1448,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 2030235,
+        "sha256": "216f025bb9577e68c9b857c7806725ba2969cbbf4c9a85f6c07188ba0db1133e",
+        "alphaExtrema": [
+          0,
+          255
+        ]
+      },
+      "runtime": {
+        "path": "public/assets/characters/shen-che.webp",
+        "format": "WEBP",
+        "width": 1086,
+        "height": 1448,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 320758,
+        "sha256": "0bdbb8e6618248db19fb6230ceead487f82337b8ab705b271e238223ac30f199",
+        "alphaExtrema": [
+          0,
+          255
+        ]
+      },
+      "references": [
+        "docs/art/portrait-sources/transparent-v1/shen-che.webp",
+        "public/assets/backgrounds/songjiang-night.webp"
+      ],
+      "nodes": [
+        "ACT_001",
+        "NODE_102",
+        "NODE_203"
+      ]
+    },
+    {
+      "name": "yang-yan",
+      "label": "杨砚",
+      "source": {
+        "path": "docs/art/portraits-v2/yang-yan.png",
+        "format": "PNG",
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 2554412,
+        "sha256": "f54416f745d4b24eb759146afce87ca4907772f39ca1eb6b5b7107e1d26b812f",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "runtime": {
+        "path": "public/assets/characters/yang-yan.webp",
+        "format": "WEBP",
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 367060,
+        "sha256": "c36c5134acea9690d0ac3160eec9b5d12d0bbf6b681cf8a97d726b1673db64f3",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "references": [
+        "docs/art/portrait-sources/transparent-v1/yang-yan.webp",
+        "public/assets/backgrounds/songjiang-night.webp",
+        "docs/art/portraits-v2/yang-youyan.png"
+      ],
+      "nodes": [
+        "NODE_002",
+        "NODE_003",
+        "NODE_201"
+      ]
+    },
+    {
+      "name": "yang-yan-sad",
+      "label": "杨砚 · 忧思",
+      "source": {
+        "path": "docs/art/portraits-v2/yang-yan-sad.png",
+        "format": "PNG",
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 2377439,
+        "sha256": "197b3a70e22ed7a818a6fdbc7d6bc188f51f45b1bfd2a2a0872f3467f05d520f",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "runtime": {
+        "path": "public/assets/characters/yang-yan-sad.webp",
+        "format": "WEBP",
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 286334,
+        "sha256": "8f2f09b3587d0b99d7a15dfc3995a65f0c8d26483ae96ae93428737bfd56b59b",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "references": [
+        "docs/art/portraits-v2/yang-yan.png",
+        "docs/art/portrait-sources/transparent-v1/yang-yan-sad.webp"
+      ],
+      "nodes": [
+        "NODE_103"
+      ]
+    },
+    {
+      "name": "chen-jiru",
+      "label": "陈继儒",
+      "source": {
+        "path": "docs/art/portraits-v2/chen-jiru.png",
+        "format": "PNG",
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 2659829,
+        "sha256": "251c6f5dbc6f0e6d3e8b8896acd83856a10d85ca8d92435e1bc0473555d37c25",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "runtime": {
+        "path": "public/assets/characters/chen-jiru.webp",
+        "format": "WEBP",
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 422528,
+        "sha256": "b438a3fadb30cc0e6324a3e6e7031b2a5aca8bfc1885b157442bf4c536cc0e1e",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "references": [
+        "docs/art/portrait-sources/transparent-v1/chen-jiru.webp",
+        "public/assets/backgrounds/songjiang-night.webp"
+      ],
+      "nodes": [
+        "NODE_101",
+        "NODE_202"
+      ]
+    },
+    {
+      "name": "yang-youyan",
+      "label": "杨幽妍",
+      "source": {
+        "path": "docs/art/portraits-v2/yang-youyan.png",
+        "format": "PNG",
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 2668671,
+        "sha256": "a4aafd5a34773a1c33574cdd6799616aaa59daaae53ef2f6567eeca4eabc36e5",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "runtime": {
+        "path": "public/assets/characters/yang-youyan.webp",
+        "format": "WEBP",
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 435246,
+        "sha256": "de2a746b43f784d80d6d443b52c8f1bf7db053cdf87cbd72c0b7f044d36cf1f5",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "references": [
+        "docs/art/portrait-sources/transparent-v1/yang-youyan.webp",
+        "public/assets/backgrounds/songjiang-night.webp"
+      ],
+      "nodes": [
+        "NODE_204"
+      ]
+    },
+    {
+      "name": "yang-youyan-sad",
+      "label": "杨幽妍 · 垂泪",
+      "source": {
+        "path": "docs/art/portraits-v2/yang-youyan-sad.png",
+        "format": "PNG",
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 2475913,
+        "sha256": "88696e5a7ee08fbfc9575f450b4c99e8d2feba680cdf006f43040d5886473ffa",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "runtime": {
+        "path": "public/assets/characters/yang-youyan-sad.webp",
+        "format": "WEBP",
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 320302,
+        "sha256": "84588bfabb45d846397d0b1f02103f294315e98aa39732cb27b739d3dd296a64",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "references": [
+        "docs/art/portraits-v2/yang-youyan.png",
+        "docs/art/portrait-sources/transparent-v1/yang-youyan-sad.webp"
+      ],
+      "nodes": [
+        "NODE_301"
+      ]
+    },
+    {
+      "name": "zhang-shengqing",
+      "label": "张圣清",
+      "source": {
+        "path": "docs/art/portraits-v2/zhang-shengqing.png",
+        "format": "PNG",
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 2494219,
+        "sha256": "730b0669e43825658b974e337c71588ddf004f02d02fb895e804c43f9b13c5a2",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "runtime": {
+        "path": "public/assets/characters/zhang-shengqing.webp",
+        "format": "WEBP",
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 373946,
+        "sha256": "78c1ff33c086f7cd93feedcb724c9ebc5cc73dc43c4f9fb4a897fe6f1ef63aa7",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "references": [
+        "docs/art/portrait-sources/transparent-v1/zhang-shengqing.webp",
+        "public/assets/backgrounds/songjiang-night.webp"
+      ],
+      "nodes": [
+        "NODE_302"
+      ]
+    },
+    {
+      "name": "yang-youyan-dawn",
+      "label": "杨幽妍 · 释然",
+      "source": {
+        "path": "docs/art/portraits-v2/yang-youyan-dawn.png",
+        "format": "PNG",
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 2592625,
+        "sha256": "0d2c1d349bebef9fc0b84c732a07e43afcacfd0d6805711509b6c11c375070f2",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "runtime": {
+        "path": "public/assets/characters/yang-youyan-dawn.webp",
+        "format": "WEBP",
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 355178,
+        "sha256": "9ab8a4dc189d6c79cd3b4e587d14115d0251c6ec8e8a8d85bd4d5ead28aabdbc",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "references": [
+        "docs/art/portraits-v2/yang-youyan.png",
+        "public/assets/backgrounds/songjiang-dawn.webp"
+      ],
+      "nodes": [
+        "NODE_304_TRUE"
+      ]
+    }
+  ]
+}

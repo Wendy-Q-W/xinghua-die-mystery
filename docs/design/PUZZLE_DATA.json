@@ -1,0 +1,556 @@
+{
+  "schemaVersion": "1.0.0",
+  "gameTitle": "杏花牒：残页疑云",
+  "puzzles": [
+    {
+      "puzzleId": "PZ_01_NARRATOR",
+      "order": 1,
+      "difficulty": "TUTORIAL",
+      "title": "第一卷：消失的在场者",
+      "contradiction": {
+        "targetKeywordIds": [
+          "KW_01_A1",
+          "KW_01_B1"
+        ]
+      },
+      "requiredEvidenceCount": 1,
+      "correctEvidenceIds": [
+        "EV_01_NARRATOR_SHIFT"
+      ],
+      "correctOptionId": "OPT_01_B",
+      "prompt": "对照 A、B 两本：找出从亲历者变为转述者的叙述人称。C 本可作旁参，但不是本题指定的配对对象。",
+      "documents": [
+        {
+          "id": "A",
+          "title": "A ·《别传》原稿残页",
+          "label": "史料底本·含艺术补白 · 游戏改编",
+          "fragments": [
+            {
+              "text": "残页上写：“",
+              "keywordId": null
+            },
+            {
+              "text": "余",
+              "keywordId": "KW_01_A1"
+            },
+            {
+              "text": "于舟次见圣清与幽妍",
+              "keywordId": null
+            },
+            {
+              "text": "合镜",
+              "keywordId": "KW_01_A2"
+            },
+            {
+              "text": "，各执其半。归来",
+              "keywordId": null
+            },
+            {
+              "text": "灯下校书",
+              "keywordId": "KW_01_A3"
+            },
+            {
+              "text": "，记其始末。”",
+              "keywordId": null
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "B ·《情史》辑录本",
+          "label": "史料传抄本·重构节选 · 游戏改编",
+          "fragments": [
+            {
+              "text": "传抄页上写：“",
+              "keywordId": null
+            },
+            {
+              "text": "友人",
+              "keywordId": "KW_01_B1"
+            },
+            {
+              "text": "于舟次见圣清与幽妍",
+              "keywordId": null
+            },
+            {
+              "text": "合镜",
+              "keywordId": "KW_01_B2"
+            },
+            {
+              "text": "，各执其半。归来",
+              "keywordId": null
+            },
+            {
+              "text": "灯下校书",
+              "keywordId": "KW_01_B3"
+            },
+            {
+              "text": "，述其始末。”",
+              "keywordId": null
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "C · 口述与档案片录",
+          "label": "艺术虚构·口述/档案 · 游戏改编",
+          "fragments": [
+            {
+              "text": "口述片录说：“那位",
+              "keywordId": null
+            },
+            {
+              "text": "梦中人",
+              "keywordId": "KW_01_C1"
+            },
+            {
+              "text": "曾讲起",
+              "keywordId": null
+            },
+            {
+              "text": "半镜",
+              "keywordId": "KW_01_C2"
+            },
+            {
+              "text": "旧事。每逢雨夜，便见他在",
+              "keywordId": null
+            },
+            {
+              "text": "灯下校书",
+              "keywordId": "KW_01_C3"
+            },
+            {
+              "text": "。”",
+              "keywordId": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "OPT_01_A",
+          "text": "两本人称没有差别，不能据此发现异文。"
+        },
+        {
+          "id": "OPT_01_B",
+          "text": "陈继儒在故事中的见证身份被“余→友人”的改写隐去。"
+        },
+        {
+          "id": "OPT_01_C",
+          "text": "只要出现“合镜”，便能证明口述本比原稿更可靠。"
+        }
+      ],
+      "providedEvidenceIds": [
+        "EV_01_NARRATOR_SHIFT"
+      ],
+      "rewardEvidenceIds": [
+        "EV_01_NARRATOR_SHIFT"
+      ],
+      "prerequisites": {
+        "puzzleIds": [],
+        "evidenceIds": []
+      },
+      "hints": [
+        "先看句首：谁在说“见”？",
+        "比较 A 本的“余”与 B 本的“友人”，再引用人称对照札记。"
+      ],
+      "adaptationNotice": "游戏改编：以下三版文本、选项和线索说明为交互所作的重构，并非历史文献逐字引文；不据此断言真实传抄动机。",
+      "feedback": {
+        "incomplete": "请选取两段文献片段，并选择一项推理结论。",
+        "limit": "一次只能比较两段；再次点击已高亮的片段即可取消。",
+        "sameDocument": "请从两份不同文献中选取片段进行对照。",
+        "wrongPair": "这两段尚未对应本题指定的矛盾。请按题目要求重新比对。",
+        "missingEvidence": "佐证尚不充分：请勾选本题所需线索；未取得的外部证据无法引用。",
+        "wrongEvidence": "这些线索尚不能共同支持本题判断，请重新选择。",
+        "wrongConclusion": "片段与线索已齐，但推理结论仍需斟酌。可以修改后再提交。",
+        "invalid": "此次选择无效，请使用当前题面提供的片段、线索与选项。",
+        "locked": "本题需要进一步调查，取得前置证据后才能进入。",
+        "success": "校勘成立：叙述者从亲历者变为转述者。人称对照札记已正式收入证据袋。"
+      }
+    },
+    {
+      "puzzleId": "PZ_02_DEATH_DATE",
+      "order": 2,
+      "difficulty": "INTERMEDIATE",
+      "title": "第二卷：错位的死期",
+      "contradiction": {
+        "targetKeywordIds": [
+          "KW_02_A2",
+          "KW_02_B2"
+        ]
+      },
+      "requiredEvidenceCount": 2,
+      "correctEvidenceIds": [
+        "EV_01_NARRATOR_SHIFT",
+        "EV_02_MEDICAL_NOTE"
+      ],
+      "correctOptionId": "OPT_02_C",
+      "prompt": "对照 A、B 两本明确记载的卒日，并结合已收录札记与待核验病历推理。C 本的相对日期只供旁参。",
+      "documents": [
+        {
+          "id": "A",
+          "title": "A ·《别传》原稿残页",
+          "label": "史料底本·含艺术补白 · 游戏改编",
+          "fragments": [
+            {
+              "text": "原稿残句记：“幽妍",
+              "keywordId": null
+            },
+            {
+              "text": "壬戌腊月二十七卒",
+              "keywordId": "KW_02_A2"
+            },
+            {
+              "text": "。旧事系于",
+              "keywordId": null
+            },
+            {
+              "text": "半镜",
+              "keywordId": "KW_02_A1"
+            },
+            {
+              "text": "，后人结",
+              "keywordId": null
+            },
+            {
+              "text": "茆龛",
+              "keywordId": "KW_02_A3"
+            },
+            {
+              "text": "以记之。”",
+              "keywordId": null
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "B ·《情史》辑录本",
+          "label": "史料传抄本·重构节选 · 游戏改编",
+          "fragments": [
+            {
+              "text": "游戏中的辑录页却记：“幽妍卒于",
+              "keywordId": null
+            },
+            {
+              "text": "天启二年九月重九日",
+              "keywordId": "KW_02_B2"
+            },
+            {
+              "text": "。遗下",
+              "keywordId": null
+            },
+            {
+              "text": "半镜",
+              "keywordId": "KW_02_B1"
+            },
+            {
+              "text": "，后人结",
+              "keywordId": null
+            },
+            {
+              "text": "茆龛",
+              "keywordId": "KW_02_B3"
+            },
+            {
+              "text": "以记之。”",
+              "keywordId": null
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "C · 口述与档案片录",
+          "label": "艺术虚构·口述/档案 · 游戏改编",
+          "fragments": [
+            {
+              "text": "片录边上有人写：“",
+              "keywordId": null
+            },
+            {
+              "text": "今岁腊月二十七",
+              "keywordId": "KW_02_C1"
+            },
+            {
+              "text": "，雨仍未停。”附来的病历标着",
+              "keywordId": null
+            },
+            {
+              "text": "12 月 27 日",
+              "keywordId": "KW_02_C2"
+            },
+            {
+              "text": "，主诉一栏为",
+              "keywordId": null
+            },
+            {
+              "text": "消渴喘促",
+              "keywordId": "KW_02_C3"
+            },
+            {
+              "text": "。",
+              "keywordId": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "OPT_02_A",
+          "text": "两个明确卒日相同，只是书写方式不同。"
+        },
+        {
+          "id": "OPT_02_B",
+          "text": "口述本用了“今岁”，所以可以忽略两本中的明确日期。"
+        },
+        {
+          "id": "OPT_02_C",
+          "text": "真实卒日在故事中指向壬戌腊月二十七；当代时间线被锁在这一天。"
+        }
+      ],
+      "providedEvidenceIds": [
+        "EV_02_MEDICAL_NOTE"
+      ],
+      "rewardEvidenceIds": [
+        "EV_02_MEDICAL_NOTE"
+      ],
+      "prerequisites": {
+        "puzzleIds": [
+          "PZ_01_NARRATOR"
+        ],
+        "evidenceIds": [
+          "EV_01_NARRATOR_SHIFT"
+        ]
+      },
+      "hints": [
+        "分别找出 A、B 中明确写出的卒日。",
+        "用人称对照札记与病历共同佐证，再判断当代日期为何与残稿呼应。"
+      ],
+      "adaptationNotice": "游戏改编：以下三版文本、选项和线索说明为交互所作的重构，并非历史文献逐字引文；不据此断言真实传抄动机。",
+      "feedback": {
+        "incomplete": "请选取两段文献片段，并选择一项推理结论。",
+        "limit": "一次只能比较两段；再次点击已高亮的片段即可取消。",
+        "sameDocument": "请从两份不同文献中选取片段进行对照。",
+        "wrongPair": "这两段尚未对应本题指定的矛盾。请按题目要求重新比对。",
+        "missingEvidence": "佐证尚不充分：请勾选本题所需线索；未取得的外部证据无法引用。",
+        "wrongEvidence": "这些线索尚不能共同支持本题判断，请重新选择。",
+        "wrongConclusion": "片段与线索已齐，但推理结论仍需斟酌。可以修改后再提交。",
+        "invalid": "此次选择无效，请使用当前题面提供的片段、线索与选项。",
+        "locked": "本题需要进一步调查，取得前置证据后才能进入。",
+        "success": "校勘成立：日期的错位指向同一天的反复。12 月 27 日病历已正式收入证据袋。第三卷仍需进一步调查。"
+      }
+    },
+    {
+      "puzzleId": "PZ_03_REINTERPRET",
+      "order": 3,
+      "difficulty": "REINTERPRETATION",
+      "title": "第三卷：执笔人是谁？",
+      "contradiction": {
+        "targetKeywordIds": [
+          "KW_03_A1",
+          "KW_03_C1"
+        ]
+      },
+      "requiredEvidenceCount": 2,
+      "correctEvidenceIds": [
+        "EV_02_MEDICAL_NOTE",
+        "EV_04_SHRINE_MIRROR"
+      ],
+      "correctOptionId": "OPT_03_A",
+      "prompt": "结合外部镜照证据，对照 A 本的病状与 C 本的当代档案，重新判断执笔人的身份。",
+      "documents": [
+        {
+          "id": "A",
+          "title": "A ·《别传》原稿残页",
+          "label": "史料底本·含艺术补白 · 游戏改编",
+          "fragments": [
+            {
+              "text": "残页写张圣清：“思之不置，",
+              "keywordId": null
+            },
+            {
+              "text": "消渴疾缠绵，一恸而卒",
+              "keywordId": "KW_03_A1"
+            },
+            {
+              "text": "。遗物",
+              "keywordId": null
+            },
+            {
+              "text": "藏沉檀匣",
+              "keywordId": "KW_03_A2"
+            },
+            {
+              "text": "，旧愿犹系于",
+              "keywordId": null
+            },
+            {
+              "text": "半镜",
+              "keywordId": "KW_03_A3"
+            },
+            {
+              "text": "。”",
+              "keywordId": null
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "B ·《情史》辑录本",
+          "label": "史料传抄本·重构节选 · 游戏改编",
+          "fragments": [
+            {
+              "text": "游戏中的辑录页只简记：“",
+              "keywordId": null
+            },
+            {
+              "text": "圣清病笃",
+              "keywordId": "KW_03_B1"
+            },
+            {
+              "text": "，追念旧约。后人见",
+              "keywordId": null
+            },
+            {
+              "text": "紫檀主",
+              "keywordId": "KW_03_B2"
+            },
+            {
+              "text": "，又闻",
+              "keywordId": null
+            },
+            {
+              "text": "箫声",
+              "keywordId": "KW_03_B3"
+            },
+            {
+              "text": "。”",
+              "keywordId": null
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "C · 口述与档案片录",
+          "label": "艺术虚构·口述/档案 · 游戏改编",
+          "fragments": [
+            {
+              "text": "当代档案记：“",
+              "keywordId": null
+            },
+            {
+              "text": "杨砚突发消渴喘促之疾",
+              "keywordId": "KW_03_C1"
+            },
+            {
+              "text": "。”沈澈的笔记停在",
+              "keywordId": null
+            },
+            {
+              "text": "病历日期",
+              "keywordId": "KW_03_C2"
+            },
+            {
+              "text": "旁，而新得的",
+              "keywordId": null
+            },
+            {
+              "text": "镜照记录",
+              "keywordId": "KW_03_C3"
+            },
+            {
+              "text": "指向茆龛中的旧事。",
+              "keywordId": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "OPT_03_A",
+          "text": "患消渴疾者原是张圣清；沈澈是他困在茆龛中的执念化身。"
+        },
+        {
+          "id": "OPT_03_B",
+          "text": "只因病状相同，就能断言当代病历是一份真实晚明原件。"
+        },
+        {
+          "id": "OPT_03_C",
+          "text": "镜照与病历互不相干，执笔人身份无需重新解释。"
+        }
+      ],
+      "providedEvidenceIds": [],
+      "rewardEvidenceIds": [],
+      "prerequisites": {
+        "puzzleIds": [
+          "PZ_02_DEATH_DATE"
+        ],
+        "evidenceIds": [
+          "EV_02_MEDICAL_NOTE",
+          "EV_04_SHRINE_MIRROR"
+        ]
+      },
+      "hints": [
+        "核对 A 本所写病者与 C 本病历中的名字。",
+        "联合病历与茆龛镜照，辨别当代身份和残存执念。"
+      ],
+      "adaptationNotice": "游戏改编：以下三版文本、选项和线索说明为交互所作的重构，并非历史文献逐字引文；不据此断言真实传抄动机。",
+      "feedback": {
+        "incomplete": "请选取两段文献片段，并选择一项推理结论。",
+        "limit": "一次只能比较两段；再次点击已高亮的片段即可取消。",
+        "sameDocument": "请从两份不同文献中选取片段进行对照。",
+        "wrongPair": "这两段尚未对应本题指定的矛盾。请按题目要求重新比对。",
+        "missingEvidence": "佐证尚不充分：请勾选本题所需线索；未取得的外部证据无法引用。",
+        "wrongEvidence": "这些线索尚不能共同支持本题判断，请重新选择。",
+        "wrongConclusion": "片段与线索已齐，但推理结论仍需斟酌。可以修改后再提交。",
+        "invalid": "此次选择无效，请使用当前题面提供的片段、线索与选项。",
+        "locked": "本题需要进一步调查，取得前置证据后才能进入。",
+        "success": "重解释成立：沈澈是张圣清困在茆龛中的执念化身。已有病历与镜照完成复核，本题不重复发放证据。"
+      }
+    }
+  ],
+  "contentVersion": "C02.1",
+  "adaptationNotice": "游戏改编：以下三版文本、选项和线索说明为交互所作的重构，并非历史文献逐字引文；不据此断言真实传抄动机。",
+  "evidences": [
+    {
+      "id": "EV_01_NARRATOR_SHIFT",
+      "title": "人称对照札记",
+      "description": "游戏改编：题面并列“余”与“友人”。核验后记录见证身份在传抄中的改变，不据此断定真实历史中的改写动机。",
+      "source": "document"
+    },
+    {
+      "id": "EV_02_MEDICAL_NOTE",
+      "title": "12 月 27 日病历",
+      "description": "游戏改编：病历记录杨砚“消渴喘促”，日期为 12 月 27 日。先作为待核验附件，第二题答对后正式入袋。",
+      "source": "document"
+    },
+    {
+      "id": "EV_04_SHRINE_MIRROR",
+      "title": "沉檀匣与茆龛镜照",
+      "description": "游戏改编：合镜后发现紫檀牌位、修竹老梅与茆龛，取得沉檀匣与镜照记录。",
+      "source": "external"
+    },
+    {
+      "id": "EV_03_CALENDAR_ANOMALY",
+      "title": "错乱的壬戌历法",
+      "description": "游戏改编：镜光揭示当代台历下的天启二年壬戌腊月二十七。",
+      "source": "external"
+    }
+  ],
+  "c02ChangeLog": {
+    "date": "2026-12-04",
+    "authorization": "制作人确认 C02 范围：保留原答案与 ID，补齐游戏改编文本、选项及必要证据配置。",
+    "preservedFields": [
+      "puzzleId",
+      "order",
+      "difficulty",
+      "title",
+      "contradiction",
+      "requiredEvidenceCount",
+      "correctEvidenceIds",
+      "correctOptionId"
+    ],
+    "evidenceRule": "providedEvidenceIds 为题面待核验线索，可用于本题提交；rewardEvidenceIds 为正确后正式入袋的证据。待核验不等于已获得，不满足外部前置条件。",
+    "externalGate": "EV_04_SHRINE_MIRROR 只能来自未来调查模块；正式 C02 不发放、不自动补齐、不暴露调试入口。",
+    "thirdReward": "第三题只复核已有 EV_02 与 EV_04，不新增或重命名证据 ID。"
+  }
+}

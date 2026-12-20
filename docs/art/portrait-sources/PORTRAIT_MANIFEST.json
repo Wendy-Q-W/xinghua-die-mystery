@@ -1,0 +1,307 @@
+{
+  "source": "https://share.gemini.google/mrkY9iIDpHp3",
+  "classification": "初版存档。制作人提供的 Gemini 公开页面原图为 RGB 白底。旧版透明 WebP 由 ImageGen 去底，现保存在 transparent-v1。",
+  "portraits": [
+    {
+      "name": "shen-che",
+      "ordinal": 6,
+      "source": {
+        "path": "docs/art/portrait-sources/shen-che.webp",
+        "format": "WEBP",
+        "width": 848,
+        "height": 1264,
+        "mode": "RGB",
+        "alpha": false,
+        "bytes": 111728,
+        "sha256": "a94acbb0a4cba76f9c3f490510147d42a894f1edf97e6e85f1be6127450c5866"
+      },
+      "runtime": {
+        "path": "docs/art/portrait-sources/transparent-v1/shen-che.webp",
+        "format": "WEBP",
+        "width": 384,
+        "height": 572,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 45946,
+        "sha256": "c6d913bbbee3983feb28475dbf40dba9b46fd3a35493da394aa1d88e76b8cda8",
+        "alphaExtrema": [
+          0,
+          255
+        ]
+      },
+      "nodes": [
+        "ACT_001",
+        "NODE_102",
+        "NODE_203"
+      ],
+      "backgroundRemoval": {
+        "generatedPngSha256": "ba4fa22a486599013ace6d4a7739ebefa88c7976b465df443dec0ec17c84ba56",
+        "sourceSize": [
+          1027,
+          1531
+        ],
+        "transparent": 121524,
+        "nearOpaque": 87776,
+        "feather": 10348,
+        "tool": "OpenAI ImageGen"
+      }
+    },
+    {
+      "name": "yang-yan",
+      "ordinal": 9,
+      "source": {
+        "path": "docs/art/portrait-sources/yang-yan.webp",
+        "format": "WEBP",
+        "width": 848,
+        "height": 1264,
+        "mode": "RGB",
+        "alpha": false,
+        "bytes": 137534,
+        "sha256": "01e5b34499b6901b1644cdf886e79d11d9212927cd4101d5d04fb99f61b36f6f"
+      },
+      "runtime": {
+        "path": "docs/art/portrait-sources/transparent-v1/yang-yan.webp",
+        "format": "WEBP",
+        "width": 384,
+        "height": 572,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 51354,
+        "sha256": "fd58b022f5ac5e837f6d0d978ed9e293e673654347754e2e2a4d55bd86be8e66",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "nodes": [
+        "NODE_002",
+        "NODE_003",
+        "NODE_201"
+      ],
+      "backgroundRemoval": {
+        "generatedPngSha256": "c4fdb51ed9b106fd854ba1a69989486d9a5aad1dd04e56d179beeb9570b751af",
+        "sourceSize": [
+          1027,
+          1531
+        ],
+        "transparent": 111017,
+        "nearOpaque": 99159,
+        "feather": 9472,
+        "tool": "OpenAI ImageGen"
+      }
+    },
+    {
+      "name": "yang-yan-sad",
+      "ordinal": 10,
+      "source": {
+        "path": "docs/art/portrait-sources/yang-yan-sad.webp",
+        "format": "WEBP",
+        "width": 848,
+        "height": 1264,
+        "mode": "RGB",
+        "alpha": false,
+        "bytes": 145742,
+        "sha256": "d99264d472b7eecbec62ae9920f241f08f90cc5de8b5b821ca724610c9e76a8d"
+      },
+      "runtime": {
+        "path": "docs/art/portrait-sources/transparent-v1/yang-yan-sad.webp",
+        "format": "WEBP",
+        "width": 384,
+        "height": 572,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 52158,
+        "sha256": "1b09359e0be760f9199681426f2f21d13acb765207706a2a307edd6a26fd543e",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "nodes": [
+        "NODE_103"
+      ],
+      "backgroundRemoval": {
+        "generatedPngSha256": "602064a567deb2499ce910814caed92f4706048f9fffcbbbced25b924f01e91a",
+        "sourceSize": [
+          1027,
+          1531
+        ],
+        "transparent": 111541,
+        "nearOpaque": 100129,
+        "feather": 7978,
+        "tool": "OpenAI ImageGen"
+      }
+    },
+    {
+      "name": "zhang-shengqing",
+      "ordinal": 12,
+      "source": {
+        "path": "docs/art/portrait-sources/zhang-shengqing.webp",
+        "format": "WEBP",
+        "width": 848,
+        "height": 1264,
+        "mode": "RGB",
+        "alpha": false,
+        "bytes": 146882,
+        "sha256": "cdad1aa823c4993eee593f4dab2940784d9af23b446ec01f1a6076610c66db1b"
+      },
+      "runtime": {
+        "path": "docs/art/portrait-sources/transparent-v1/zhang-shengqing.webp",
+        "format": "WEBP",
+        "width": 384,
+        "height": 572,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 46330,
+        "sha256": "a7e67ea026f981db043cb62f1efb84c903898ae3a2806bc2973fd6e9eb128763",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "nodes": [
+        "NODE_302"
+      ],
+      "backgroundRemoval": {
+        "generatedPngSha256": "f0da722e05ab945c038539252eefec8b477a82eea29c74abeb0cdc6a09e1ce0b",
+        "sourceSize": [
+          1027,
+          1531
+        ],
+        "transparent": 113097,
+        "nearOpaque": 100463,
+        "feather": 6088,
+        "tool": "OpenAI ImageGen"
+      }
+    },
+    {
+      "name": "yang-youyan",
+      "ordinal": 15,
+      "source": {
+        "path": "docs/art/portrait-sources/yang-youyan.webp",
+        "format": "WEBP",
+        "width": 848,
+        "height": 1264,
+        "mode": "RGB",
+        "alpha": false,
+        "bytes": 105496,
+        "sha256": "aa4fe9a60a9b2fc39e77687a9d41c19c7cd4acc2881072372f1e02cb0194cc75"
+      },
+      "runtime": {
+        "path": "docs/art/portrait-sources/transparent-v1/yang-youyan.webp",
+        "format": "WEBP",
+        "width": 384,
+        "height": 572,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 41200,
+        "sha256": "91a783f5917d3487648457b9ca52b0fe792dd363f9d8464375e96eaa3f5a74e7",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "nodes": [
+        "NODE_204",
+        "NODE_304_TRUE"
+      ],
+      "backgroundRemoval": {
+        "generatedPngSha256": "24fdfb913ccf001cb652527097ff3d764392cac273043df48c91b06d3adf542d",
+        "sourceSize": [
+          1027,
+          1531
+        ],
+        "transparent": 126858,
+        "nearOpaque": 84562,
+        "feather": 8228,
+        "tool": "OpenAI ImageGen"
+      }
+    },
+    {
+      "name": "yang-youyan-sad",
+      "ordinal": 16,
+      "source": {
+        "path": "docs/art/portrait-sources/yang-youyan-sad.webp",
+        "format": "WEBP",
+        "width": 848,
+        "height": 1264,
+        "mode": "RGB",
+        "alpha": false,
+        "bytes": 120578,
+        "sha256": "58ab9dc61aedd839a8b91a71e3ff24aa08441dc6ed6e0c8dee1d78bd19e8ae33"
+      },
+      "runtime": {
+        "path": "docs/art/portrait-sources/transparent-v1/yang-youyan-sad.webp",
+        "format": "WEBP",
+        "width": 384,
+        "height": 572,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 40974,
+        "sha256": "ac08b2f7a1b31cf6699b4ab467d5858d7626b1eba64d9f125b25de2bb25c246c",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "nodes": [
+        "NODE_301"
+      ],
+      "backgroundRemoval": {
+        "generatedPngSha256": "1e6802ee85a3bd718f89af3bf1ba41f9cdc5dd19190689d6cfd7828e6d92a93c",
+        "sourceSize": [
+          1027,
+          1531
+        ],
+        "transparent": 128543,
+        "nearOpaque": 84262,
+        "feather": 6843,
+        "tool": "OpenAI ImageGen"
+      }
+    },
+    {
+      "name": "chen-jiru",
+      "ordinal": 18,
+      "source": {
+        "path": "docs/art/portrait-sources/chen-jiru.webp",
+        "format": "WEBP",
+        "width": 848,
+        "height": 1264,
+        "mode": "RGB",
+        "alpha": false,
+        "bytes": 165792,
+        "sha256": "adfd17ed0380dad976d74f2776089560a47bdb0bbba11272748474257137f8d4"
+      },
+      "runtime": {
+        "path": "docs/art/portrait-sources/transparent-v1/chen-jiru.webp",
+        "format": "WEBP",
+        "width": 384,
+        "height": 572,
+        "mode": "RGBA",
+        "alpha": true,
+        "bytes": 59484,
+        "sha256": "50fd14bba22e016053cf22573c3f959174e57fe7f4e7502d2fe20c7ea6296677",
+        "alphaExtrema": [
+          0,
+          254
+        ]
+      },
+      "nodes": [
+        "NODE_101",
+        "NODE_202"
+      ],
+      "backgroundRemoval": {
+        "generatedPngSha256": "f8bc80381e018ae8d5b8dd2e56a447a05a5f4eee6335f9c4dadf0e2912858abe",
+        "sourceSize": [
+          1027,
+          1531
+        ],
+        "transparent": 108408,
+        "nearOpaque": 103454,
+        "feather": 7786,
+        "tool": "OpenAI ImageGen"
+      }
+    }
+  ],
+  "supersededBy": "docs/art/portraits-v2/PORTRAIT_MANIFEST.json"
+}
