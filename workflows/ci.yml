@@ -1,0 +1,39 @@
+name: Check and build
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.25.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm check
+      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm test:e2e
+      - run: python scripts/package-demo.py
+      - run: node scripts/check-portraits.mjs
+      - run: node scripts/test-offline.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xinghuadie-playable
+          path: |
+            dist/
+            release/index.html
+            release/*zip
+          retention-days: 14
