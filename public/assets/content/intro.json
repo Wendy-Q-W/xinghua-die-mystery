@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "sceneId": "SCN_INTRO",
+  "nodeId": "NODE_001",
+  "chapter": "序幕 · 雨夜残页",
+  "location": "2026 年 · 松江古籍馆",
+  "paragraphs": [
+    "2026 年，春雨夜，松江古籍馆。",
+    "桌上的手机屏幕亮了一下——日历通知栏隐约闪过一行古怪的小字：“腊月二十七 · 壬戌”。"
+  ],
+  "notification": "腊月二十七 · 壬戌"
+}
